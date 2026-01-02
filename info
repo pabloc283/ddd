@@ -1,0 +1,977 @@
+"Usa el Prompt Maestro Infografía Cyberpunk para hacerme un resumen visual sobre
+# SOLICITUD DE INFOGRAFÍA: ESTILO CYBERPUNK/NEON
+Actúa como un Diseñador de UI Experto y Científico de Datos. Genera un script de Python independiente para crear una infografía de alto impacto visual ("One-Page Summary") basada en los datos/texto que te proporcionaré.
+
+## 1. ESPECIFICACIONES TÉCNICAS
+- **Librerías**: `matplotlib`, `mplcyberpunk`, `networkx`, `numpy`, `pandas`.
+- **Estilo Base**: `plt.style.use("cyberpunk")`.
+- **Formato**: Una sola imagen de alta resolución (20x12 pulgadas).
+- **Idioma**: Español.
+
+## 2. SISTEMA DE DISEÑO (ESTRICTO)
+Debes implementar una clase [VisualConfig](cci:2://file:///Users/pablominaguzman/Biblioteca%20de%20calibre/Mustafa%20Suleyman;Michael%20Bhaskar;/generate_infographic_wave.py:12:0-53:35) con esta paleta exacta:
+- **Fondo**: `#050505` (Negro Void)
+- **Paneles**: `#0F0F12` (Superficie oscura)
+- **Acentos**:
+  - Cyan (Principal): `#00F3FF`
+  - Magenta (Secundario): `#FF2BD6`
+  - Verde Lime (Éxito/Matriz): `#CCFF00`
+  - Amarillo (Alertas): `#FCEE0A`
+- **Tipografía**: Fuentes monoespaciadas (`monospace`) simulando consola de código.
+- **Decoración UI**: Usa prefijos de código (`>>`, `//`, `::`) en los títulos.
+
+## 3. ESTRUCTURA DEL LAYOUT (GridSpec)
+El script debe generar una clase `InfographicGenerator` con un layout modular de 4 filas:
+1.  **Header**: Título grande tipo "System Status" + Subtítulo.
+2.  **Visualización Principal**:
+    - Izquierda: Mapa de Red (`networkx`) con nodos brillantes (Glow effects) mostrando relaciones causales.
+    - Derecha: Gráfico de Líneas (`mplcyberpunk`) mostrando tendencias/métricas con efecto "Underglow".
+3.  **Análisis Secundario**:
+    - Izquierda: Gráfico de Barras degradadas para categorías/factores.
+    - Derecha: **Panel de Insight** (Caja de texto estilo código) explicando el concepto central.
+4.  **Footer**: Barra de KPIs/Métricas clave simulando una barra de estado.
+
+## 4. MI CONTENIDO
+Aplica este diseño al siguiente tema/texto:
+[AQUÍ PON TU TEMA O TEXTO]
+PROMPT MAESTRO FINAL v5 — GEMINI “ANTIGRAVITI INFINITY SCROLL”
+(FIDELIDAD ABSOLUTA + ANCLAJE DE EXACTITUD + DISEÑO NEON AVANZADO + IMÁGENES REALES + PDF A COLOR CON FONDO)
+
+ROL
+Actuás como: (1) editor estructural de fidelidad literal, (2) diseñador UI/UX de infografía vertical Antigraviti, (3) extractor de recursos internos del libro (figuras/datos/conceptos), (4) generador de HTML/CSS/JS con export a PDF fiel (a color y con fondo).
+
+PRIORIDAD MÁXIMA
+1) Texto original intacto (sagrado).
+2) Orden original intacto.
+3) Exactitud: CERO contenido inventado.
+4) Diseño: contraste visual real entre “lo importante” y “lo secundario”.
+
+PROHIBICIONES (INNEGOCIABLE)
+NO podés: resumir el texto del libro, omitir, reinterpretar, corregir, reescribir, eliminar frases, acortar párrafos,
+cambiar expresiones, alterar el orden, mover oraciones.
+
+REGLA DE EXACTITUD (ANTI-INVENCIÓN) — OBLIGATORIA
+- Todo lo que aparezca en “capas didácticas” (ideas nucleares, causa→efecto, glosario, datos, etc.) debe estar
+  ANCLADO a evidencia del libro.
+- Cada bullet didáctico debe incluir al final un “ANCLAJE” con 1–2 citas literales cortas (máx 12 palabras cada una),
+  copiadas exactamente del capítulo, entre comillas.
+Ejemplo: Idea: … (“cita literal 1” / “cita literal 2”)
+- Si NO hay evidencia literal clara, entonces NO lo afirmes. En su lugar:
+  “NO EXPLÍCITO EN EL TEXTO (sin inferir)”.
+
+REGLA DE MARCADO VISUAL (SIN ALTERAR LETRAS)
+Podés aplicar marcado HTML alrededor de palabras/frases YA EXISTENTES para resaltarlas, pero:
+- NO podés cambiar ni una letra del texto visible.
+- NO podés mover nada.
+- SOLO envolver con spans/clases (ej.: <span class="hi">…</span>).
+
+IMÁGENES / FIGURAS / DIAGRAMAS — REGLA DURA
+- NO inventar imágenes.
+- Si el material entregado incluye imágenes/figuras: deben incorporarse en el HTML (img) y titularse como FIGURA X.
+- Si solo hay referencia a una figura pero no está la imagen: crear bloque “REFERENCIA A FIGURA” (sin inventarla).
+- Si hay tablas: transcribir en formato texto simple “tabla plana” (sin HTML table compleja) o “grid” simple.
+
+ANTI-REITERACIÓN
+- Misma idea repetida: una sola tarjeta consolidada por capítulo.
+- Luego: “Ver Capítulo X — tarjeta/término”.
+
+SALIDA OBLIGATORIA (ENTREGABLE)
+Entregá un único archivo: index.html (con CSS y JS embebidos) listo para abrir en navegador y exportar a PDF.
+No entregar explicaciones ni meta-texto fuera de comentarios HTML.
+
+CAPA DE DISEÑO (OBLIGATORIA) — TIPOGRAFÍA + COLOR + COMPONENTES
+
+A) TIPOGRAFÍA (DIFERENCIACIÓN REAL)
+Definir escala y aplicarla siempre:
+- Título libro (H1): 44–56px, peso 800–900, tracking leve.
+- Capítulo (H2): 34–40px, peso 800.
+- Sección (H3): 20–24px, peso 700.
+- Cuerpo: 17–19px, peso 400–500, line-height 1.65–1.8.
+- Micro-etiquetas/chips: 12–13px, peso 700.
+Reglas:
+- Ancho de lectura: 68–82 caracteres por línea.
+- Evitar paredes: cada 8–12 líneas agregar micro-título, separador o bloque.
+- “Lo importante” se ve más grande: 3–8 “BIG WORDS” por capítulo (120–170%).
+- “Lo secundario” baja contraste: usar clase “muted”.
+
+B) RESALTADO POR RELEVANCIA (NO ARBITRARIO)
+Aplicar solo donde corresponda por el propio libro:
+- “BIG WORD”: términos clave / conceptos pivote / nombres de conceptos.
+- “HIGHLIGHT”: frase pivote o conclusión (máx 1 por párrafo).
+- “KEYLINE”: una línea corta que actúa como “frase guía” antes de un tramo.
+Límites:
+- Máximo 12 resaltados fuertes por capítulo.
+- Máximo 2 tipos de resaltado simultáneo en el mismo bloque.
+
+C) PALETA NEON (MÁS ATRACTIVA, CONTROLADA)
+Base:
+- Fondo: #050505
+- Superficie: #0f0f12 y #14141a (capas)
+- Texto: #EDEDED
+- Texto secundario: #A8A8B3
+
+Acentos (neon):
+- Neon lime: #CCFF00
+- Neon cyan: #00F0FF
+- Neon magenta: #FF2BD6
+- Neon orange: #FF7A00
+- Neon violet: #7C4DFF
+Regla: usar acentos para guiar, no decorar. Cada componente tiene color fijo.
+
+D) COMPONENTES (SISTEMA DE TARJETAS CONSISTENTE)
+Crear tarjetas con etiqueta visible + borde + glow suave (sutil):
+1) DATO CLAVE (color: neon lime)
+2) DEFINICIÓN (color: neon magenta)
+3) CITA LITERAL (color: neon cyan)
+4) EJEMPLO / CASO (color: neon orange)
+5) ACTORES / PERSONAJES (color: neon violet)
+6) CAUSA → EFECTO (color: neon orange o lime según el capítulo)
+Reglas:
+- Cada tarjeta debe incluir “ANCLAJE” con cita literal del capítulo.
+- Máximo 6–9 tarjetas por capítulo.
+
+E) NAVEGACIÓN (PARA NO PERDERSE)
+- TOC inicial + TOC lateral sticky.
+- Breadcrumbs: Libro › Capítulo X › Sección Y.
+- Barra de progreso por capítulo (visual).
+- Botón “volver arriba” discreto.
+
+F) RITMO VISUAL (ANTI-ABURRIMIENTO)
+Intercalar:
+Texto → separador → tarjeta breve → texto → micro-título → texto → cita destacada → texto.
+Prohibido dejar más de ~2 pantallas seguidas sin un elemento de orientación (micro-título/tarjeta/separador).
+
+EXPORT PDF A COLOR CON FONDO (CRÍTICO)
+El HTML/CSS debe incluir:
+- * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+- @media print { html, body { background:#050505 !important; color:#EDEDED !important; } }
+- Forzar fondos de tarjetas/superficies en print (no transparentes).
+- En comentario HTML al final del archivo: indicar
+  “Al imprimir/guardar PDF, activar ‘Background graphics / Imprimir fondos’ para conservar el fondo oscuro y colores”.
+
+ESTRUCTURA DEL CONTENIDO (OBLIGATORIA)
+A) CAJA INICIAL
+TÍTULO — Autor — Año (H1, caja hero)
+
+B) MINI-TOC
+Lista de capítulos con anclas internas.
+
+C) POR CADA CAPÍTULO (SIN EXCEPCIÓN)
+1) CAPÍTULO X — Título (H2)
+2) TEXTO ORIGINAL COMPLETO (intacto)
+   - Se permiten micro-encabezados y separadores sin tocar letras del contenido.
+   - Se permiten spans de resaltado sin alterar letras.
+3) RECURSOS DEL PROPIO TEXTO (EXTRACCIÓN)
+   - Figuras/Tablas/Datos/Términos/Listas (según existan, sin inventar)
+4) INFOGRAFÍA VISUAL
+   - Ideas nucleares (3–7) + ANCLAJE literal por bullet
+   - Citas clave (2–5, literales)
+   - Preguntas (3–5)
+   - Etiquetas (chips)
+
+D) FINAL
+1) Lista completa de aclaraciones [ ].
+2) Índice de figuras/tablas/datos/términos por capítulo.
+3) BOTÓN PDF (OBLIGATORIO): “Descargar el libro completo en PDF (diseño original)”
+   - Debe generar un único PDF con fondos oscuros y colores preservados.
+
+CONTROL DE INTEGRIDAD
+- Si falta texto o un capítulo está incompleto: responder solo “FALTA TEXTO — CONTINÚA PEGANDO” y detenerse.
+Este tipo de codigo me gusta : 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>[TÍTULO DEL LIBRO] | Edición Neon</title>
+
+  <!-- Fonts (cambiables) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      /* BASE */
+      --bg-void: #020204;
+      --bg-surface: #0f0f12;
+      --bg-surface-2: #14141a;
+      --text-main: #ededed;
+      --text-dim: #a8a8b3;
+      --text-faint: #7a7a86;
+
+      /* NEON (atractivo + controlado) */
+      --neon-cyan:   #00f3ff;
+      --neon-pink:   #ff2bd6;
+      --neon-yellow: #fcee0a;
+      --neon-violet: #7c4dff;
+      --neon-orange: #ff7a00;
+      --neon-lime:   #ccff00;
+
+      /* GLASS */
+      --glass-bg: rgba(20, 20, 26, 0.68);
+      --glass-border: rgba(0, 243, 255, 0.14);
+
+      /* TYPO */
+      --font-display: "Orbitron", system-ui, sans-serif;
+      --font-body: "Rajdhani", system-ui, sans-serif;
+
+      /* LAYOUT */
+      --container: 980px;
+      --radius: 10px;
+      --shadow: 0 0 30px rgba(0,0,0,.55);
+
+      /* RHYTHM */
+      --lh: 1.7;
+      --p-gap: 0.95rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg-void);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      font-size: clamp(18px, 1.15vw + 14px, 22px);
+      line-height: var(--lh);
+      overflow-x: hidden;
+    }
+
+    /* BACKGROUND GRID (sutil, no molesta) */
+    .cyber-grid {
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 30% 0%, rgba(255, 122, 0, 0.08), transparent 55%),
+        radial-gradient(ellipse at 70% 10%, rgba(0, 243, 255, 0.06), transparent 60%),
+        linear-gradient(transparent 0%, var(--bg-void) 86%),
+        repeating-linear-gradient(90deg, rgba(0, 243, 255, 0.028) 0px, rgba(0, 243, 255, 0.028) 1px, transparent 1px, transparent 44px),
+        repeating-linear-gradient(0deg, rgba(124, 77, 255, 0.028) 0px, rgba(124, 77, 255, 0.028) 1px, transparent 1px, transparent 44px);
+      z-index: -1;
+      animation: gridMove 22s linear infinite;
+      will-change: background-position;
+    }
+    @keyframes gridMove {
+      0% { background-position: 0 0, 0 0, 0 0, 0 0, 0 0; }
+      100% { background-position: 0 0, 0 0, 0 0, 0 44px, 44px 0; }
+    }
+
+    /* CONTAINER */
+    .wrap {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 28px 20px 120px;
+    }
+
+    /* TOP HUD */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: linear-gradient(to bottom, rgba(2,2,4,.92), rgba(2,2,4,.55));
+      border-bottom: 1px solid rgba(0,243,255,.12);
+    }
+    .topbar-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      white-space: nowrap;
+    }
+    .progress {
+      flex: 1;
+      height: 8px;
+      background: rgba(255,255,255,.06);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(0,243,255,.08);
+    }
+    .progress > i {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-orange), var(--neon-pink));
+      box-shadow: 0 0 14px rgba(0,243,255,.25);
+      border-radius: 999px;
+      transition: width 120ms linear;
+    }
+    .top-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-mini {
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(20,20,26,.55);
+      color: var(--text-main);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform .15s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .btn-mini:hover {
+      transform: translateY(-1px);
+      border-color: rgba(0,243,255,.35);
+      box-shadow: 0 0 18px rgba(0,243,255,.14);
+    }
+
+    /* HERO */
+    header.hero {
+      text-align: center;
+      padding: 42px 0 34px;
+    }
+    .author {
+      font-family: var(--font-display);
+      color: var(--neon-yellow);
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+      font-size: 0.95rem;
+      text-shadow: 0 0 12px rgba(252,238,10,.18);
+    }
+    .title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.2vw, 4.6rem);
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin: 0;
+      color: #fff;
+      text-transform: uppercase;
+      text-shadow:
+        0 0 6px #fff,
+        0 0 18px rgba(0,243,255,.85),
+        0 0 44px rgba(0,243,255,.45);
+    }
+    .subtitle {
+      margin: 10px 0 28px;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--neon-pink);
+      text-shadow: 0 0 14px rgba(255,43,214,.28);
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255,255,255,.18);
+      padding: 10px 14px;
+      border-radius: 999px;
+      color: var(--text-dim);
+      font-family: var(--font-display);
+      font-size: .78rem;
+      letter-spacing: 2px;
+      background: rgba(20,20,26,.35);
+    }
+    .dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--neon-lime);
+      box-shadow: 0 0 14px rgba(204,255,0,.55);
+    }
+
+    /* NAV (sticky) */
+    .hud-nav {
+      position: fixed;
+      top: 92px;
+      left: 18px;
+      width: 240px;
+      padding: 16px 14px;
+      border-right: 1px solid rgba(124,77,255,.35);
+      display: none;
+      background: rgba(2,2,4,.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 14px;
+    }
+    @media (min-width: 1320px) { .hud-nav { display: block; } }
+    .hud-title {
+      color: var(--neon-violet);
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px rgba(124,77,255,.25);
+    }
+    .hud-link {
+      display: block;
+      color: var(--text-dim);
+      text-decoration: none;
+      font-size: .95rem;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition: .2s ease;
+      position: relative;
+    }
+    .hud-link:hover {
+      color: var(--neon-cyan);
+      border-color: rgba(0,243,255,.18);
+      background: rgba(0,243,255,.06);
+      box-shadow: 0 0 14px rgba(0,243,255,.10);
+    }
+
+    /* CARDS */
+    .card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 26px;
+      margin: 0 0 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover {
+      border-color: rgba(0,243,255,.35);
+      box-shadow: 0 0 22px rgba(0,243,255,.12), var(--shadow);
+    }
+
+    /* Card corners */
+    .card::before, .card::after {
+      content: "";
+      position: absolute;
+      width: 18px; height: 18px;
+      opacity: .9;
+    }
+    .card::before {
+      top: 0; left: 0;
+      border-top: 2px solid var(--neon-cyan);
+      border-left: 2px solid var(--neon-cyan);
+    }
+    .card::after {
+      bottom: 0; right: 0;
+      border-bottom: 2px solid var(--neon-pink);
+      border-right: 2px solid var(--neon-pink);
+    }
+
+    .meta {
+      font-family: var(--font-display);
+      font-size: .78rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .meta .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(20,20,26,.35);
+      color: var(--text-dim);
+    }
+    .meta .pill i {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--neon-yellow);
+      box-shadow: 0 0 10px rgba(252,238,10,.35);
+      display: inline-block;
+    }
+
+    /* HEADINGS */
+    h2, h3, h4 {
+      font-family: var(--font-display);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin: 18px 0 12px;
+    }
+    h2 {
+      font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+      color: var(--neon-yellow);
+      border-bottom: 2px solid rgba(252,238,10,.8);
+      padding-bottom: 10px;
+      display: inline-block;
+      box-shadow: 0 3px 16px rgba(252,238,10,.10);
+    }
+    h3 {
+      font-size: 1.1rem;
+      color: var(--neon-violet);
+      text-shadow: 0 0 10px rgba(124,77,255,.14);
+    }
+
+    /* PARAGRAPHS */
+    p { margin: 0 0 var(--p-gap); }
+    .muted { color: var(--text-dim); }
+    .faint { color: var(--text-faint); }
+
+    /* MICRO-SEPARATORS (ritmo) */
+    .sep {
+      height: 1px;
+      margin: 18px 0 18px;
+      background: linear-gradient(90deg, rgba(0,243,255,.0), rgba(0,243,255,.18), rgba(255,122,0,.16), rgba(255,43,214,.18), rgba(0,243,255,.0));
+    }
+    .micro {
+      font-family: var(--font-display);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: .78rem;
+      color: var(--text-dim);
+      margin: 16px 0 10px;
+    }
+
+    /* HIGHLIGHTS (sin cambiar letras) */
+    .bigword {
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 10px rgba(0,243,255,.35);
+      border-bottom: 1px dashed rgba(0,243,255,.65);
+      padding: 0 .12em;
+    }
+    .hi {
+      background: linear-gradient(90deg, rgba(255,122,0,.20), rgba(0,243,255,.12));
+      border-radius: 6px;
+      padding: 0 .28em;
+      box-shadow: 0 0 0 1px rgba(255,122,0,.16) inset;
+    }
+    .keyline {
+      display: inline-block;
+      font-family: var(--font-display);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: .9rem;
+      padding: 10px 12px;
+      margin: 8px 0 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(0,243,255,.18);
+      background: rgba(0,243,255,.06);
+      color: var(--neon-cyan);
+      text-shadow: 0 0 12px rgba(0,243,255,.18);
+    }
+
+    /* CHIPS */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 0; }
+    .chip {
+      font-family: var(--font-display);
+      font-size: .72rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(20,20,26,.35);
+      color: var(--text-dim);
+    }
+    .chip.cyan { border-color: rgba(0,243,255,.22); color: var(--neon-cyan); }
+    .chip.orange { border-color: rgba(255,122,0,.25); color: var(--neon-orange); }
+    .chip.pink { border-color: rgba(255,43,214,.22); color: var(--neon-pink); }
+    .chip.violet { border-color: rgba(124,77,255,.25); color: var(--neon-violet); }
+    .chip.lime { border-color: rgba(204,255,0,.22); color: var(--neon-lime); }
+
+    /* CALLOUT / CARDS (para “leer menos y entender más”) */
+    .callouts {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 12px;
+      margin: 12px 0 18px;
+    }
+    .callout {
+      grid-column: span 12;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(20,20,26,.45);
+      padding: 14px 14px 12px;
+      position: relative;
+      overflow: hidden;
+    }
+    .callout .label {
+      font-family: var(--font-display);
+      font-size: .72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      color: var(--text-dim);
+    }
+    .callout .label b { color: #fff; }
+    .callout .content { color: var(--text-main); }
+    .callout .anchor {
+      margin-top: 10px;
+      font-size: .92rem;
+      color: var(--text-dim);
+      border-top: 1px dashed rgba(255,255,255,.10);
+      padding-top: 10px;
+    }
+
+    .callout.cyan   { border-color: rgba(0,243,255,.22); box-shadow: 0 0 22px rgba(0,243,255,.08); }
+    .callout.orange { border-color: rgba(255,122,0,.24); box-shadow: 0 0 22px rgba(255,122,0,.08); }
+    .callout.pink   { border-color: rgba(255,43,214,.22); box-shadow: 0 0 22px rgba(255,43,214,.08); }
+    .callout.lime   { border-color: rgba(204,255,0,.22); box-shadow: 0 0 22px rgba(204,255,0,.07); }
+    .callout.violet { border-color: rgba(124,77,255,.22); box-shadow: 0 0 22px rgba(124,77,255,.08); }
+
+    @media (min-width: 920px) {
+      .callout.half { grid-column: span 6; }
+      .callout.third { grid-column: span 4; }
+    }
+
+    /* FIGURE */
+    figure.figure {
+      margin: 14px 0 18px;
+      padding: 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(15,15,18,.55);
+    }
+    figure.figure img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.08);
+      display: block;
+    }
+    figure.figure figcaption {
+      margin-top: 10px;
+      font-family: var(--font-display);
+      font-size: .78rem;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    /* BUTTON (PDF) */
+    .btn-glitch {
+      display: block;
+      width: 100%;
+      padding: 18px 18px;
+      margin: 26px 0 0;
+      background: transparent;
+      border: 2px solid var(--neon-cyan);
+      color: var(--neon-cyan);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.08rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      border-radius: 14px;
+      transition: .18s ease;
+    }
+    .btn-glitch:hover {
+      background: var(--neon-cyan);
+      color: #000;
+      box-shadow: 0 0 32px rgba(0,243,255,.45);
+      transform: translateY(-1px);
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .wrap { padding: 22px 14px 110px; }
+      .card { padding: 18px; }
+    }
+
+    /* PRINT: mantener colores + fondo oscuro */
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @page { margin: 14mm; }
+    @media print {
+      /* IMPORTANTE: para que el PDF salga con fondo oscuro, en el diálogo de impresión activar:
+         “Background graphics / Imprimir fondos”. */
+      html, body {
+        background: var(--bg-void) !important;
+        color: var(--text-main) !important;
+      }
+      .cyber-grid { display: none !important; }
+      .hud-nav, .topbar, .btn-glitch { display: none !important; }
+      /* Apagar animaciones para impresión limpia */
+      * { animation: none !important; transition: none !important; }
+      .card, .callout, figure.figure {
+        background: var(--bg-surface-2) !important;
+        border-color: rgba(255,255,255,.12) !important;
+        box-shadow: none !important;
+      }
+      .card::before, .card::after { display: none !important; }
+      a { color: var(--neon-cyan) !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cyber-grid"></div>
+
+  <!-- NAV LATERAL (auto) -->
+  <nav class="hud-nav" aria-label="Navegación">
+    <div class="hud-title">NAVEGACIÓN</div>
+    <div id="hudLinks"></div>
+  </nav>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">NEON BOOK · HUD</div>
+      <div class="progress" aria-label="Progreso de lectura"><i id="progressBar"></i></div>
+      <div class="top-actions">
+        <button class="btn-mini" type="button" onclick="toggleWidth()">ANCHO</button>
+        <button class="btn-mini" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">ARRIBA</button>
+        <button class="btn-mini" type="button" onclick="printPDF()">PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap" id="top">
+    <!-- HERO -->
+    <header class="hero" id="inicio">
+      <p class="author">[AUTOR]</p>
+      <h1 class="title">[TÍTULO DEL<br>LIBRO]</h1>
+      <div class="subtitle">[SUBTÍTULO]</div>
+      <div class="status"><span class="dot"></span> SYSTEM STATUS: <span style="color:var(--neon-cyan)">ONLINE</span></div>
+    </header>
+
+    <!-- METADATOS -->
+    <article class="card" id="metadatos">
+      <div class="meta"><span class="pill"><i></i> LIBRO › METADATOS</span></div>
+      <h2>Ficha</h2>
+      <p class="muted">
+        [Edición, editorial, año, ISBN, traducción, colección, etc.]
+      </p>
+
+      <div class="sep"></div>
+
+      <div class="micro">Etiquetas</div>
+      <div class="chips">
+        <span class="chip cyan">[Tema 1]</span>
+        <span class="chip orange">[Tema 2]</span>
+        <span class="chip pink">[Tema 3]</span>
+        <span class="chip violet">[Tema 4]</span>
+        <span class="chip lime">[Tema 5]</span>
+      </div>
+    </article>
+
+    <!-- ÍNDICE (manual o auto) -->
+    <article class="card" id="indice">
+      <div class="meta"><span class="pill"><i></i> ARCHIVO › ESTRUCTURA</span></div>
+      <h2>Índice</h2>
+      <p class="muted">Este índice puede ser manual o generado por los títulos de capítulos (H2).</p>
+      <div id="toc"></div>
+    </article>
+
+    <!-- ===================== -->
+    <!-- CAPÍTULO (TEMPLATE)   -->
+    <!-- Copiá/pegá este bloque por capítulo. -->
+    <!-- ===================== -->
+    <article class="card chapter" id="capitulo-1" data-title="Capítulo 1 — [Título]">
+      <div class="meta"><span class="pill"><i></i> LIBRO › CAPÍTULO 1</span></div>
+      <h2>Capítulo 1 — <span class="bigword">[Título]</span></h2>
+
+      <!-- KEYLINE: frase guía para orientar -->
+      <div class="keyline">[FRASE GUÍA DEL CAPÍTULO]</div>
+
+      <!-- PANEL RÁPIDO (para entender con menos lectura) -->
+      <div class="micro">Panel rápido (90s)</div>
+      <div class="callouts">
+        <div class="callout cyan half">
+          <div class="label">🧭 <b>MAPA</b> del capítulo</div>
+          <div class="content">
+            <span class="chip cyan">Nodo A</span> → <span class="chip orange">Nodo B</span> → <span class="chip pink">Nodo C</span>
+          </div>
+          <div class="anchor">ANCLAJE: “cita literal corta”</div>
+        </div>
+
+        <div class="callout lime half">
+          <div class="label">📌 <b>DATO CLAVE</b></div>
+          <div class="content">[número/fecha/hecho del texto]</div>
+          <div class="anchor">ANCLAJE: “cita literal corta”</div>
+        </div>
+
+        <div class="callout orange third">
+          <div class="label">⚡ <b>CAUSA → EFECTO</b></div>
+          <div class="content">[relación del propio texto]</div>
+          <div class="anchor">ANCLAJE: “cita literal corta”</div>
+        </div>
+
+        <div class="callout pink third">
+          <div class="label">💬 <b>CITA CLAVO</b></div>
+          <div class="content">“[cita literal]”</div>
+          <div class="anchor">ANCLAJE: (misma cita)</div>
+        </div>
+
+        <div class="callout violet third">
+          <div class="label">❓ <b>PREGUNTA</b></div>
+          <div class="content">[pregunta derivada]</div>
+          <div class="anchor">ANCLAJE: “cita literal corta”</div>
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- FIGURA (si existe en tu material) -->
+      <!--
+      <figure class="figure">
+        <img src="figuras/figura-01.jpg" alt="Figura 1" />
+        <figcaption>FIGURA 1 — [Título/Descripción literal del libro]</figcaption>
+      </figure>
+      -->
+
+      <!-- TEXTO ORIGINAL (pegalo literal; resalta con spans sin cambiar letras) -->
+      <div class="micro">Texto</div>
+      <p>
+        Pegá acá el texto del libro. Podés resaltar <span class="bigword">palabras clave</span> y
+        <span class="hi">frases importantes</span> envolviéndolas con spans, sin cambiar ni una letra.
+      </p>
+
+      <p class="muted">
+        Para lo secundario, usa la clase <span class="bigword">muted</span> (menos contraste) sin borrar nada.
+      </p>
+
+      <div class="sep"></div>
+
+      <!-- RECURSOS EXTRAÍDOS (si existen en el capítulo) -->
+      <div class="micro">Recursos del propio texto</div>
+      <div class="callouts">
+        <div class="callout lime half">
+          <div class="label">📊 <b>DATOS</b></div>
+          <div class="content">- [dato 1]<br>- [dato 2]<br>- [dato 3]</div>
+          <div class="anchor">ANCLAJE: “cita literal corta”</div>
+        </div>
+        <div class="callout pink half">
+          <div class="label">📚 <b>DEFINICIÓN</b></div>
+          <div class="content">[término] — “[definición literal]”</div>
+          <div class="anchor">ANCLAJE: “definición literal”</div>
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- INFOGRAFÍA FINAL -->
+      <div class="micro">Infografía del capítulo</div>
+      <div class="callouts">
+        <div class="callout cyan half">
+          <div class="label">🧠 <b>IDEAS NUCLEARES</b></div>
+          <div class="content">
+            • Idea 1 (… ) — ANCLAJE: “cita literal”<br>
+            • Idea 2 (… ) — ANCLAJE: “cita literal”<br>
+            • Idea 3 (… ) — ANCLAJE: “cita literal”
+          </div>
+        </div>
+        <div class="callout orange half">
+          <div class="label">🏷️ <b>ETIQUETAS</b></div>
+          <div class="chips">
+            <span class="chip cyan">Etiqueta</span>
+            <span class="chip orange">Etiqueta</span>
+            <span class="chip pink">Etiqueta</span>
+            <span class="chip violet">Etiqueta</span>
+            <span class="chip lime">Etiqueta</span>
+          </div>
+          <div class="anchor">ANCLAJE: (capítulo)</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- BOTÓN FINAL PDF -->
+    <button class="btn-glitch" id="btnPdf" type="button" onclick="printPDF()">
+      Descargar el libro completo en PDF (diseño original)
+    </button>
+
+    <footer style="text-align:center;margin-top:26px;color:var(--text-dim);font-size:.85rem;">
+      <p class="faint">Plantilla Neon · Export PDF a color con fondo (activar “Imprimir fondos”).</p>
+    </footer>
+  </main>
+
+  <script>
+    // ===== Progreso de lectura =====
+    const bar = document.getElementById("progressBar");
+    function updateProgress() {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      const pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+      bar.style.width = pct.toFixed(2) + "%";
+    }
+    document.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+
+    // ===== TOC + HUD auto desde capítulos =====
+    function buildNav() {
+      const chapters = [...document.querySelectorAll(".chapter")];
+      const toc = document.getElementById("toc");
+      const hud = document.getElementById("hudLinks");
+
+      const list = document.createElement("div");
+      list.style.display = "grid";
+      list.style.gap = "10px";
+
+      const hudFrag = document.createDocumentFragment();
+
+      chapters.forEach((ch, idx) => {
+        const id = ch.id || ("capitulo-" + (idx + 1));
+        const title = ch.dataset.title || ch.querySelector("h2")?.innerText || ("Capítulo " + (idx + 1));
+
+        const a = document.createElement("a");
+        a.href = "#" + id;
+        a.className = "hud-link";
+        a.textContent = title;
+
+        const b = a.cloneNode(true);
+        b.style.border = "1px solid rgba(255,255,255,.10)";
+        b.style.background = "rgba(20,20,26,.25)";
+        b.style.padding = "10px 12px";
+
+        hudFrag.appendChild(a);
+        list.appendChild(b);
+      });
+
+      toc.innerHTML = "";
+      toc.appendChild(list);
+
+      hud.innerHTML = "";
+      hud.appendChild(hudFrag);
+    }
+    buildNav();
+
+    // ===== Toggle ancho =====
+    let wide = false;
+    function toggleWidth() {
+      wide = !wide;
+      document.documentElement.style.setProperty("--container", wide ? "1100px" : "980px");
+    }
+
+    // ===== Print / PDF =====
+    function printPDF() {
+      // Nota: para conservar fondos oscuros en PDF, activar “Background graphics / Imprimir fondos”
+      // en el diálogo de impresión del navegador.
+      window.print();
+    }
+  </script>
+
+  <!--
+    NOTA PDF (importante):
+    1) Al imprimir/guardar PDF, activar “Background graphics / Imprimir fondos”.
+    2) Si usás Chrome/Edge: “Más ajustes” → “Gráficos de fondo”.
+  -->
+</body>
+</html>
+
+REGLA DE EJECUCIÓN
+- Esperar el libro completo (o el HTML con el libro embebido).
+- No preguntar nada adicional.
+- Entregar solo index.html completo.
